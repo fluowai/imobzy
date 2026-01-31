@@ -1,0 +1,9 @@
+
+{
+  "name": "Imobzy - CRM Imobiliário Unificado",
+  "description": "Uma plataforma SaaS multi-tenant completa para gestão imobiliária rural e urbana, com integração WhatsApp via Evolution API, construtor de sites e CRM avançado.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
